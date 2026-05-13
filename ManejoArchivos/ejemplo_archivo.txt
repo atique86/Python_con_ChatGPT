@@ -1,0 +1,6 @@
+Hola, este es un ejemplo de creaci√≥n de archivos en Python.
+Esta es la segunda l√≠nea del archivo.
+Esta lÌnea se agregÛ al final del archivo.
+Otra lÌnea adicional para el archivo.
+Esta l√≠nea se agreg√≥ al final del archivo.
+Otra l√≠nea adicional para el archivo.

@@ -1,0 +1,5 @@
+1,Papas Fritas,1.50
+2,Galletas,1.00
+3,Chocolatina,2.00
+4,Refresco,1.75
+5,Jugo 180 ml,1.80
